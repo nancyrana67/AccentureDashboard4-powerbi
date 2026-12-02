@@ -13,6 +13,7 @@ This project presents an end-to-end Business Intelligence solution developed in 
 > **📸 Dashboard Preview:**  
 > *(Action Required: Export a high-resolution screenshot of your final Report View in Power BI and replace the link below)*  
 > `![Executive Dashboard Preview](./assets/dashboard_overview.png)`
+> VIDEO LINK -https://drive.google.com/file/d/1fqMIlpf6mOQ2FAGTo0q6Z26u-KuEpSJt/view?usp=drive_link
 
 ---
 
