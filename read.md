@@ -36,17 +36,7 @@ Organizations often struggle with fragmented data across multiple tables, making
 
 ---
 
-## 📂 Project Structure
-```text
-├── 📁 data/
-│   └── raw_dataset.xlsx          # Source data tables (Fact & Dimensions)
-├── 📁 assets/
-│   ├── dashboard_overview.png    # Full report view screenshot
-│   ├── data_model.png            # Star schema relationship view
-│   └── kpi_cards.png             # Close-up of executive KPIs
-├── 📊 [Your_Project_Name].pbix   # Main Power BI Desktop file
-├── 📄 LICENSE                    # MIT License documentation
-└── 📄 README.md                  # Project documentation
+
 ```
 
 ---
@@ -139,10 +129,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## ✍️ Author
 **Nancy Rana**  
 > *"Data transformed into structure becomes insights; insights transformed into strategy becomes growth."*
-
-* **LinkedIn:** [Your LinkedIn Profile Link]
-* **GitHub:** [Your GitHub Profile Link]
-* **Portfolio:** [Your Portfolio Link]
 
 ---
 
